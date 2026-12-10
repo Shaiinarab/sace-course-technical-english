@@ -4,7 +4,7 @@
 
 A Persian-first, mobile-friendly static learning companion for practical English used in programming, documentation, debugging, Git/GitHub, collaboration and technical interviews. Designed for Zand Institute of Higher Education, Shiraz.
 
-**Live site:** https://shaiinarab.github.io/ce-english/
+**Live site:** https://shaiinarab.github.io/zand-ce-course-technical-english/
 
 ## Features
 
@@ -48,7 +48,7 @@ The workflow at `.github/workflows/deploy.yml` builds on pushes to `main` and de
 2. Set Build and deployment → Source to **GitHub Actions**.
 3. Push to `main` or run the workflow manually.
 4. Confirm the build and deploy jobs pass in Actions.
-5. Visit https://shaiinarab.github.io/ce-english/.
+5. Visit https://shaiinarab.github.io/zand-ce-course-technical-english/.
 
 ## Learning model
 
@@ -69,14 +69,14 @@ MIT. See [LICENSE](LICENSE).
 
 ## اتصال به اکوسیستم Zand CE
 
-این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [Zand CE Hub](https://shaiinarab.github.io/zand-ce-association/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-association/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
+این مسیر مستقل است، اما از هسته مشترک مهارت‌ها و معیارهای تحویل در [Zand CE Hub](https://shaiinarab.github.io/zand-ce-hub/) و [معماری یادگیری میان‌رشته‌ای](https://github.com/Shaiinarab/zand-ce-hub/blob/main/06-research/learning-architecture.md) پیروی می‌کند.
 
-- [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/workshop-zero/)
-- [Bootcraft — Systems & Linux](https://shaiinarab.github.io/bootcraft-workshops/)
-- [Zand Researcher — Research Skills](https://shaiinarab.github.io/zand-researcher/)
-- [CE English — Technical English](https://shaiinarab.github.io/ce-english/)
-- [Web3 & DeFi Roadmap](https://shaiinarab.github.io/web3-roadmap/)
-- [Quantitative Finance Roadmap](https://shaiinarab.github.io/Quant-roadmap/)
-- [FinTech Roadmap](https://shaiinarab.github.io/Fintech-roadmap/)
+- [Workshop Zero — AI & Agent Engineering](https://shaiinarab.github.io/zand-ce-event-workshop-zero/)
+- [Bootcraft — Systems & Linux](https://shaiinarab.github.io/zand-ce-event-bootcraft/)
+- [Zand Researcher — Research Skills](https://shaiinarab.github.io/zand-ce-roadmap-research/)
+- [CE English — Technical English](https://shaiinarab.github.io/zand-ce-course-technical-english/)
+- [Web3 & DeFi Roadmap](https://shaiinarab.github.io/zand-ce-event-web3/)
+- [Quantitative Finance Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-quant/)
+- [FinTech Roadmap](https://shaiinarab.github.io/zand-ce-roadmap-fintech/)
 
 تیم‌های پروژه بر اساس مسئله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
