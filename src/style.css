@@ -47,3 +47,8 @@
 [hidden]{display:none!important}
 
 @media(max-width:560px){.sace-wrap{padding:0 18px}}
+
+/* a11y: touch targets for nav rows */
+.sace-bar a{min-height:44px;display:inline-flex;align-items:center}
+.ecosystem a,.ecosystem-links a{min-height:44px;display:inline-flex;align-items:center}
+@media (max-width:900px){.navlinks a,.nav-cta,.brand{min-height:44px;display:inline-flex;align-items:center;padding:8px 12px}}
