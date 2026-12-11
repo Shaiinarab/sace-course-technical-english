@@ -52,3 +52,6 @@
 .sace-bar a{min-height:44px;display:inline-flex;align-items:center}
 .ecosystem a,.ecosystem-links a{min-height:44px;display:inline-flex;align-items:center}
 @media (max-width:900px){.navlinks a,.nav-cta,.brand{min-height:44px;display:inline-flex;align-items:center;padding:8px 12px}}
+
+/* v3c — nav rows on small screens */
+@media (max-width:900px){nav a{padding-top:12px;padding-bottom:12px}}
