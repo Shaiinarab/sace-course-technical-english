@@ -41,7 +41,6 @@
     const stage = stages[current];
     if (!stage) return renderResult();
 
-    const question = stage.qs[0];
     const questionIndex = Object.keys(answers).filter(key => key.startsWith(stage.id + ":")).length;
     const item = stage.qs[questionIndex];
 
@@ -126,7 +125,7 @@
       detail = "برای گام بعد، پروژه پورتفولیو را اجرا کن و توانایی توضیح شفاهی آن را جداگانه بررسی کن.";
     } else {
       verdict = `پیشنهاد شروع: ماژول ${placement + 1}`;
-      detail = `ماژول ${placement} را هم برای مرور نگه دار؛ این نتیجه فقط از پرسش‌های همین خودارزیابی به دست آمده است.`;
+      detail = `ماژول ${placement + 1} را برای تمرین بیشتر نگه دار؛ این نتیجه فقط از پرسش‌های همین خودارزیابی به دست آمده است.`;
     }
 
     const reviewList = reviewStages.length
