@@ -4,7 +4,7 @@
   "repo_url": "https://github.com/Shaiinarab/sace-course-technical-english",
   "live_url": "https://shaiinarab.github.io/sace-course-technical-english/",
   "kind": "course",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "protocol": {
     "read_first": [
       "AGENTS.md (if present)",
@@ -86,7 +86,7 @@
       "id": "ask-deep-research-ai-era-technical-english-course",
       "type": "deep-research",
       "priority": "high",
-      "status": "open",
+      "status": "claimed",
       "title": "Deep research: AI-era technical English course",
       "question": "Refresh a 2026 technical English curriculum for CE/EE/BME students: AI speaking practice, open corpora, assessment without AI cheating, and Persian-speaker pitfalls.",
       "target_path": "wants/answers/ask-deep-research-ai-era-technical-english-course.md",
@@ -99,7 +99,8 @@
       "sources_required": true,
       "filled_by": null,
       "filled_at": null,
-      "evidence": []
+      "evidence": [],
+      "claimed_by": "GPT-6 + Consensus"
     }
   ]
 }
