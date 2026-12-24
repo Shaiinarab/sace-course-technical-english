@@ -78,4 +78,11 @@ MIT. See [LICENSE](LICENSE).
 - [Quantitative Finance Roadmap](https://shaiinarab.github.io/sace-roadmap-quant/)
 - [FinTech Roadmap](https://shaiinarab.github.io/sace-roadmap-fintech/)
 
-تیم‌های پروژه بر اساس مسئله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
+تیم‌های پروژه بر اساس مساله شکل می‌گیرند؛ دانشجوها می‌توانند از چند مسیر عضو بگیرند و با Project Brief، interfaceهای روشن و بازبینی همتا همکاری کنند.
+
+## یادگیری در عصر هوش مصنوعی
+
+- `AI-LEARNING.md` — راهنمای یادگیری با هوش مصنوعی به عنوان معلم و منتقد، نه ماشین جواب.
+- `wants/README.md` — کارهای باز پژوهشی و محتوایی؛ هر دستیار هوش مصنوعی با دسترسی وب می‌تواند آن‌ها را پر کند.
+- `wants/wants.json` — همان کارها به شکل ماشین‌خوان.
+- `llms.txt` — نقشه کوتاه سایت برای دستیارهای هوش مصنوعی.

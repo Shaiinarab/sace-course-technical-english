@@ -20,6 +20,7 @@ jobs:
           node-version: 24
       - run: npm install
       - run: npm run build
+      - run: cp llms.txt ./dist/llms.txt
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ./dist
