@@ -24,7 +24,7 @@ Every module includes vocabulary, a language function, reading/listening/writing
 ## Technology
 
 - TypeScript 7.1.2
-- Vite 8.4.1
+- Vite 8.4.6
 - Tailwind CSS 4.3.5
 - Chart.js 4.6.3
 - Node.js 24
@@ -38,6 +38,7 @@ Requirements: Node.js 24 and npm.
 
 ```bash
 npm ci
+npm run check
 npm run typecheck
 npm run dev
 ```
