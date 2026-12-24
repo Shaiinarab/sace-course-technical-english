@@ -41,7 +41,8 @@
     const stage = stages[current];
     if (!stage) return renderResult();
 
-    const questionIndex = Object.keys(answers).filter(key => key.startsWith(stage.id + ":")).length;
+    const stageKey = stage.num || String(current + 1);
+    const questionIndex = Object.keys(answers).filter(key => key.startsWith(stageKey + ":")).length;
     const item = stage.qs[questionIndex];
 
     root.innerHTML = `
@@ -75,7 +76,7 @@
     });
 
     const record = (value) => {
-      answers[stage.id + ":" + questionIndex] = value;
+      answers[stageKey + ":" + questionIndex] = value;
       if (questionIndex + 1 < stage.qs.length) {
         renderQuestion();
       } else {
@@ -94,8 +95,9 @@
 
   function renderResult() {
     const perStage = stages.map((stage, index) => {
+      const stageKey = stage.num || String(index + 1);
       const results = stage.qs.map((question, questionIndex) => {
-        const answer = answers[stage.id + ":" + questionIndex];
+        const answer = answers[stageKey + ":" + questionIndex];
         return answer !== undefined && answer === question.a;
       });
       return {
@@ -103,7 +105,7 @@
         index,
         total: results.length,
         correct: results.filter(Boolean).length,
-        skipped: stage.qs.filter((_, questionIndex) => answers[stage.id + ":" + questionIndex] === -1).length,
+        skipped: stage.qs.filter((_, questionIndex) => answers[stageKey + ":" + questionIndex] === -1).length,
         allCorrect: results.every(Boolean)
       };
     });
@@ -132,9 +134,8 @@
       ? `<ul class="sace-gaps">${reviewStages.map(stage => `<li><b>ماژول ${stage.index + 1} — ${esc(stage.title)}</b>: ${stage.correct}/${stage.total} پاسخ درست؛ ${stage.skipped} ردشده</li>`).join("")}</ul>`
       : "<p>در این مجموعه پرسشی برای مرور مشخص نشد.</p>";
 
-    const focusStage = perStage[placement] || perStage[perStage.length - 1];
-    const links = (cfg.nextLinks?.[focusStage?.id] || []).map(link =>
-      `<a href="${safeHref(link.url)}" rel="noopener noreferrer">${esc(link.t)}</a>`
+    const links = (Array.isArray(cfg.nextLinks) ? cfg.nextLinks : []).map(link =>
+      `<article><a href="${safeHref(link.href)}" rel="noopener noreferrer">${esc(link.t)}</a><p>${esc(link.d)}</p></article>`
     ).join("");
 
     root.innerHTML = `
