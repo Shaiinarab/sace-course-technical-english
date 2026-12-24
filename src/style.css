@@ -57,3 +57,14 @@
 
 /* v3c — nav rows on small screens */
 @media (max-width:900px){nav a{padding-top:12px;padding-bottom:12px}}
+
+
+/* Evidence, resource and external-link blocks */
+.resources{margin-block:20px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+.resources ul{display:grid;gap:12px;margin:12px 0 0;padding-inline-start:20px}
+.resources li{padding-inline-start:4px}
+.resources a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:3px}
+.resources li p{margin:4px 0 0;color:var(--muted);font-size:.92rem}
+.assessment-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px;margin-block:18px}
+.assessment-grid article{padding:14px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.assessment-grid p{margin:8px 0 0;color:var(--muted)}
