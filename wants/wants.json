@@ -86,7 +86,7 @@
       "id": "ask-deep-research-ai-era-technical-english-course",
       "type": "deep-research",
       "priority": "high",
-      "status": "claimed",
+      "status": "filled",
       "title": "Deep research: AI-era technical English course",
       "question": "Refresh a 2026 technical English curriculum for CE/EE/BME students: AI speaking practice, open corpora, assessment without AI cheating, and Persian-speaker pitfalls.",
       "target_path": "wants/answers/ask-deep-research-ai-era-technical-english-course.md",
@@ -97,9 +97,26 @@
         "No invented people, dates, numbers or links"
       ],
       "sources_required": true,
-      "filled_by": null,
-      "filled_at": null,
-      "evidence": [],
+      "filled_by": "GPT-6 + Consensus",
+      "filled_at": "2026-12-25",
+      "evidence": [
+        "https://doi.org/10.1177/0033688211419392",
+        "https://doi.org/10.22190/jtesap230425028h",
+        "https://doi.org/10.18485/esptoday.2024.12.1.5",
+        "https://doi.org/10.24093/awej/vol17no1.25",
+        "https://doi.org/10.1080/10494820.2026.2706560",
+        "https://doi.org/10.1007/s44217-026-01508-8",
+        "https://doi.org/10.58487/akrabjuara.v11i1.2755",
+        "https://doi.org/10.11591/ijere.v15i6.38987",
+        "https://www.coe.int/en/web/education/newsroom/-/asset_publisher/fkf5o6A9gZZK/content/id/63912058",
+        "https://github.com/skills/introduction-to-github",
+        "https://developers.google.com/tech-writing/one",
+        "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+        "https://docs.python.org/3/tutorial/",
+        "https://stackoverflow.com/help/how-to-ask",
+        "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request",
+        "https://man7.org/linux/man-pages/"
+      ],
       "claimed_by": "GPT-6 + Consensus"
     }
   ]
