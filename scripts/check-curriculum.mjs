@@ -19,7 +19,7 @@ for (const week of weeks) {
   }
   assert(Array.isArray(week.days) && week.days.length === 7, `${prefix}: expected seven daily activities`);
   assert(Array.isArray(week.vocab) && week.vocab.length > 0, `${prefix}: vocabulary list is empty`);
-  assert(week.targetBand.includes("پیشنهادی") && week.targetBand.includes("غیررسمی"),
+  assert(typeof week.targetBand === "string" && week.targetBand.includes("پیشنهادی") && week.targetBand.includes("غیررسمی"),
     `${prefix}: CEFR target must be marked provisional and unofficial`);
   assert(Array.isArray(week.resources) && week.resources.length >= 2,
     `${prefix}: add at least two curated resources`);
