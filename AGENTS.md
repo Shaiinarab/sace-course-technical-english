@@ -18,14 +18,14 @@ Do not create a second curriculum copy in README or application code. Update the
 
 - Node.js 24
 - TypeScript 7.1.2
-- Vite 8.4.1
+- Vite 8.4.6
 - Tailwind CSS 4.3.5
 - Chart.js 4.6.3
 - GitHub Pages; Vite base path is /sace-course-technical-english/
 
 This is a static client-side application. Do not add a server dependency or htmx unless a real HTTP endpoint and a concrete progressive-enhancement use case are introduced. The Go/htmx stack belongs to the SACE Hub.
 
-Use npm ci for reproducible installs. Before claiming a build passed, run npm run typecheck and npm run build or inspect the corresponding successful GitHub Actions run.
+Use npm ci for reproducible installs. Before claiming a build passed, run npm run check, npm run typecheck and npm run build or inspect the corresponding successful GitHub Actions run.
 
 ## UX and content standards
 
