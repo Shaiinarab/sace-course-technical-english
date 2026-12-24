@@ -3,7 +3,22 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": {"dev":"vite --host 0.0.0.0","build":"tsc --noEmit && vite build","preview":"vite preview","typecheck":"tsc --noEmit"},
-  "dependencies": {"chart.js":"^4.5.1","htmx.org":"4.0.2"},
-  "devDependencies": {"@tailwindcss/vite":"^4.1.17","tailwindcss":"^4.1.17","typescript":"7.0.2","vite":"^7.2.2"}
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "chart.js": "^4.6.3"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "7.1.2",
+    "vite": "^8.4.1"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
 }
