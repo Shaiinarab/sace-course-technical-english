@@ -1,88 +1,166 @@
-/* SACE pathway diagnostic engine (shared, config-driven).
-   window.SACE_DIAG = {title, intro, stages:[{num,title,qs:[{q,opts,a,concept}]}]}
-   Scoring: a stage is mastered when ALL its questions are correct.
-   Placement = first unmastered stage. Gaps = unmastered stages at/before
-   placement (prerequisite holes) + concept of the first missed question
-   in the placement stage ("stuck on X"). No storage, no network. */
-(function () {
-  window.SACE_DIAG_INIT = function () {
-  var cfg = window.SACE_DIAG;
-  var root = document.getElementById('sace-diag');
-  if (!cfg || !root) return;
-  var stages = cfg.stages;
-  var total = stages.reduce(function (n, s) { return n + s.qs.length; }, 0);
-  var idx = 0, answers = {}, done = false;
-  var fa = function (n) { return String(n).replace(/\d/g, function (d) { return '۰۱۲۳۴۵۶۷۸۹'[d]; }); };
+(() => {
+  const root = document.getElementById("sace-diag");
+  const cfg = window.SACE_DIAG;
+  if (!root || !cfg) return;
 
-  function flat() {
-    var out = [];
-    stages.forEach(function (s, si) { s.qs.forEach(function (q) { out.push({ s: si, q: q }); }); });
-    return out;
-  }
-  var items = flat();
+  const esc = (value) => String(value ?? "").replace(/[&<>"']/g, (char) => ({
+    "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+  })[char]);
 
-  function render() {
-    if (done) return report();
-    var it = items[idx], s = stages[it.s], q = it.q, key = 'q' + idx;
-    var pct = Math.round((idx / total) * 100);
-    var html = '<p class="sace-eyebrow">SACE DIAGNOSTIC · ' + fa(idx + 1) + ' / ' + fa(total) + '</p>' +
-      '<h2>' + cfg.title + '</h2><p class="sace-sub">' + cfg.intro + '</p>' +
-      '<div class="bar"><i style="width:' + pct + '%"></i></div>' +
-      '<div class="sace-q"><p class="stage">STAGE ' + s.num + ' · ' + s.title + '</p><h3>' + q.q + '</h3><div class="sace-opts">';
-    q.opts.forEach(function (o, oi) {
-      html += '<button type="button" class="sace-opt' + (answers[key] === oi ? ' sel' : '') + '" data-k="' + key + '" data-v="' + oi + '">' + o + '</button>';
-    });
-    html += '<button type="button" class="sace-opt' + (answers[key] === -1 ? ' sel' : '') + '" data-k="' + key + '" data-v="-1">نمی‌دانم — رد شو</button></div></div>' +
-      '<div class="sace-nav">' +
-      '<button type="button" class="sace-btn" id="sace-next" ' + (answers[key] === undefined ? 'disabled' : '') + '>' +
-      (idx === total - 1 ? 'دیدن نتیجه من' : 'سوال بعد') + '</button>' +
-      (idx > 0 ? '<button type="button" class="sace-btn ghost" id="sace-prev">سوال قبل</button>' : '') +
-      '<span class="sace-count">مرحله: ' + s.title + ' — برای هر مرحله باید همه سوال‌هایش درست باشد تا «مسلط» شمرده شوی.</span></div>';
-    root.innerHTML = html;
-    root.querySelectorAll('.sace-opt').forEach(function (b) {
-      b.addEventListener('click', function () {
-        answers[b.dataset.k] = +b.dataset.v;
-        root.querySelectorAll('.sace-opt').forEach(function (x) { x.classList.toggle('sel', x === b); });
-        document.getElementById('sace-next').disabled = false;
-      });
-    });
-    var nx = document.getElementById('sace-next');
-    if (nx) nx.addEventListener('click', function () { if (idx === total - 1) { done = true; report(); } else { idx++; render(); } });
-    var pv = document.getElementById('sace-prev');
-    if (pv) pv.addEventListener('click', function () { idx--; render(); });
-  }
-
-  function report() {
-    var per = stages.map(function (s, si) {
-      var right = 0, tot = s.qs.length, firstMiss = null;
-      s.qs.forEach(function (q, qi) {
-        var pos = items.findIndex(function (x) { return x.s === si; }) + qi;
-        if (answers['q' + pos] === q.a) right++;
-        else if (!firstMiss) firstMiss = q.concept;
-      });
-      return { s: s, right: right, tot: tot, ok: right === tot, miss: firstMiss };
-    });
-    var place = per.findIndex(function (p) { return !p.ok; });
-    if (place === -1) place = per.length; // all mastered
-    var gaps = per.filter(function (p) { return !p.ok; });
-    var verdict, detail;
-    if (place === 0) { verdict = 'در نقطه شروع هستی — و این بهترین جای شروع است.'; detail = 'از مرحله صفر شروع کن؛ پایین این صفحه کارت شروع مسیر هست. هیچ میان‌بری لازم نیست: هر مرحله روی قبلی سوار می‌شود.'; }
-    else if (place >= per.length - 1) { verdict = 'در آخرین ایستگاه مسیر هستی.'; detail = 'تقریبا همه مراحل را بلدی؛ روی پروژه پایانی و یک شاخه تخصصی تمرکز کن، نه روی شروع دوباره.'; }
-    else { verdict = 'جایگاه تو: مرحله «' + per[place].s.title + '» — درست وسط مسیر.'; detail = 'مراحل قبل را مسلطی. این‌جا گیر کرده‌ای روی مفهومی مشخص (پایین)، و بقیه مسیر روی همین مفهوم سوار می‌شود.'; }
-    if (place === per.length) { verdict = 'همه مراحل را مسلطی — وقتش پروژه پایانی است.'; detail = 'آزمون تشخیصی مسیر را کامل پاس کردی. حالا خروجی واقعی بساز و در کارگاه‌های مرتبط ارایه بده.'; }
-    var stuck = gaps.length ? ('<p><b>گیر اصلی تو:</b> ' + gaps[0].s.title + ' — مفهوم «' + (gaps[0].miss || gaps[0].s.title) + '». اول همین را رفع کن، بعد برگرد سراغ سوال‌ها.</p>') : '';
-    var gapList = gaps.length > 1 ? '<p><b>حفره‌های پیش‌نیاز</b> (مراحل بلدنشده پیش از جایگاهت): ' + gaps.slice(1).map(function (g) { return g.s.title; }).join('، ') + ' — ترتیب یادگیری را از همین‌ها بچین.</p>' : '';
-    var rows = per.map(function (p) {
-      return '<li><span>' + p.s.num + ' · ' + p.s.title + '</span><span class="' + (p.ok ? 'ok' : 'gap') + '">' + (p.ok ? '✓ مسلط (' + fa(p.right) + '/' + fa(p.tot) + ')' : '✗ نیاز به کار (' + fa(p.right) + '/' + fa(p.tot) + ') — مفهوم: ' + (p.miss || '—')) + '</span></li>';
-    }).join('');
-    root.innerHTML = '<p class="sace-eyebrow">SACE DIAGNOSTIC · RESULT</p><h2>نتیجه تشخیص جایگاهی</h2>' +
-      '<div class="sace-result"><h3 class="verdict">' + verdict + '</h3><p>' + detail + '</p>' + stuck + gapList +
-      '<ul class="sace-stages">' + rows + '</ul>' +
-      (cfg.nextLinks ? '<div class="sace-links">' + cfg.nextLinks.map(function (l) { return '<a class="sace-link" href="' + l.href + '"><b>' + l.t + '</b><span>' + l.d + '</span></a>'; }).join('') + '</div>' : '') +
-      '<div class="sace-nav"><button type="button" class="sace-btn ghost" id="sace-restart">آزمون دوباره</button></div></div>';
-    document.getElementById('sace-restart').addEventListener('click', function () { idx = 0; answers = {}; done = false; render(); root.scrollIntoView({ behavior: 'smooth' }); });
-  }
-  render();
+  const safeHref = (raw) => {
+    try {
+      const url = new URL(raw, window.location.origin);
+      if (url.protocol !== "https:" && url.origin !== window.location.origin) return "#";
+      return esc(url.href);
+    } catch {
+      return "#";
+    }
   };
-  window.SACE_DIAG_INIT();
+
+  const stages = Array.isArray(cfg.stages) ? cfg.stages : [];
+  const answers = {};
+  let current = 0;
+
+  function renderIntro() {
+    root.innerHTML = `
+      <div class="sace-diag-head">
+        <p class="sace-eyebrow">SELF-CHECK · خودارزیابی کوتاه</p>
+        <h2>${esc(cfg.title)}</h2>
+        <p>${esc(cfg.intro)}</p>
+        <p class="sace-note">این ابزار فقط نقطه شروع پیشنهادی می‌دهد؛ آزمون استاندارد CEFR یا گواهی سطح زبان نیست.</p>
+        <div class="sace-actions"><button type="button" class="sace-btn" id="sace-start">شروع خودارزیابی</button></div>
+      </div>`;
+    root.querySelector("#sace-start").addEventListener("click", () => {
+      current = 0;
+      Object.keys(answers).forEach(key => delete answers[key]);
+      renderQuestion();
+    });
+  }
+
+  function renderQuestion() {
+    const stage = stages[current];
+    if (!stage) return renderResult();
+
+    const stageKey = stage.num || String(current + 1);
+    const questionIndex = Object.keys(answers).filter(key => key.startsWith(stageKey + ":")).length;
+    const item = stage.qs[questionIndex];
+
+    root.innerHTML = `
+      <div class="sace-diag-head">
+        <p class="sace-eyebrow">MODULE ${String(current + 1).padStart(2, "0")} / ${stages.length}</p>
+        <h2>${esc(stage.title)}</h2>
+        <p class="sace-note">پرسش ${questionIndex + 1} از ${stage.qs.length}</p>
+        <div class="sace-progress"><span style="width:${Math.round((Object.keys(answers).length / stages.reduce((n, s) => n + s.qs.length, 0)) * 100)}%"></span></div>
+      </div>
+      <div class="sace-q">
+        <h3 tabindex="-1">${esc(item.q)}</h3>
+        <div class="sace-options" role="group" aria-label="گزینه‌های پاسخ">
+          ${item.opts.map((option, index) => `<button type="button" class="sace-option" data-answer="${index}" aria-pressed="false">${esc(option)}</button>`).join("")}
+        </div>
+        <div class="sace-actions">
+          <button type="button" class="sace-btn" id="sace-next" disabled>ثبت و ادامه</button>
+          <button type="button" class="sace-btn secondary" id="sace-skip">رد کردن</button>
+        </div>
+      </div>`;
+
+    let selected = null;
+    root.querySelectorAll("[data-answer]").forEach(button => {
+      button.addEventListener("click", () => {
+        selected = Number(button.dataset.answer);
+        root.querySelectorAll("[data-answer]").forEach(option => {
+          option.classList.toggle("selected", option === button);
+          option.setAttribute("aria-pressed", String(option === button));
+        });
+        root.querySelector("#sace-next").disabled = false;
+      });
+    });
+
+    const record = (value) => {
+      answers[stageKey + ":" + questionIndex] = value;
+      if (questionIndex + 1 < stage.qs.length) {
+        renderQuestion();
+      } else {
+        current += 1;
+        if (current < stages.length) renderQuestion();
+        else renderResult();
+      }
+    };
+
+    root.querySelector("#sace-next").addEventListener("click", () => {
+      if (selected !== null) record(selected);
+    });
+    root.querySelector("#sace-skip").addEventListener("click", () => record(-1));
+    root.querySelector(".sace-q h3")?.focus();
+  }
+
+  function renderResult() {
+    const perStage = stages.map((stage, index) => {
+      const stageKey = stage.num || String(index + 1);
+      const results = stage.qs.map((question, questionIndex) => {
+        const answer = answers[stageKey + ":" + questionIndex];
+        return answer !== undefined && answer === question.a;
+      });
+      return {
+        ...stage,
+        index,
+        total: results.length,
+        correct: results.filter(Boolean).length,
+        skipped: stage.qs.filter((_, questionIndex) => answers[stageKey + ":" + questionIndex] === -1).length,
+        allCorrect: results.every(Boolean)
+      };
+    });
+
+    const firstUncleared = perStage.findIndex(stage => !stage.allCorrect);
+    const placement = firstUncleared === -1 ? perStage.length : firstUncleared;
+    const totalQuestions = stages.reduce((count, stage) => count + stage.qs.length, 0);
+    const correctAnswers = perStage.reduce((count, stage) => count + stage.correct, 0);
+    const skippedAnswers = perStage.reduce((count, stage) => count + stage.skipped, 0);
+    const reviewStages = perStage.filter(stage => !stage.allCorrect);
+
+    let verdict;
+    let detail;
+    if (placement === 0) {
+      verdict = "پیشنهاد شروع: ماژول ۱";
+      detail = "برای شروع، پایه‌های انگلیسی مهندسی کامپیوتر و دستورهای روزمره را تمرین کن.";
+    } else if (placement === perStage.length) {
+      verdict = "پاسخ‌های ثبت‌شده در همه ماژول‌ها درست بود.";
+      detail = "برای گام بعد، پروژه پورتفولیو را اجرا کن و توانایی توضیح شفاهی آن را جداگانه بررسی کن.";
+    } else {
+      verdict = `پیشنهاد شروع: ماژول ${placement + 1}`;
+      detail = `ماژول ${placement + 1} را برای تمرین بیشتر نگه دار؛ این نتیجه فقط از پرسش‌های همین خودارزیابی به دست آمده است.`;
+    }
+
+    const reviewList = reviewStages.length
+      ? `<ul class="sace-gaps">${reviewStages.map(stage => `<li><b>ماژول ${stage.index + 1} — ${esc(stage.title)}</b>: ${stage.correct}/${stage.total} پاسخ درست؛ ${stage.skipped} ردشده</li>`).join("")}</ul>`
+      : "<p>در این مجموعه پرسشی برای مرور مشخص نشد.</p>";
+
+    const links = (Array.isArray(cfg.nextLinks) ? cfg.nextLinks : []).map(link =>
+      `<article><a href="${safeHref(link.href)}" rel="noopener noreferrer">${esc(link.t)}</a><p>${esc(link.d)}</p></article>`
+    ).join("");
+
+    root.innerHTML = `
+      <div class="sace-result">
+        <p class="sace-eyebrow">YOUR STARTING POINT · نقطه شروع پیشنهادی</p>
+        <h2>${esc(verdict)}</h2>
+        <p>${esc(detail)}</p>
+        <p class="sace-note">خلاصه: ${correctAnswers} از ${totalQuestions} پاسخ درست؛ ${skippedAnswers} پرسش ردشده. دو پرسش برای هر ماژول، نمونه‌ای بسیار کوچک است و تسلط یا سطح CEFR را اثبات نمی‌کند.</p>
+        <div class="sace-stage-results">
+          ${perStage.map(stage => `
+            <article class="sace-stage-result">
+              <b>${esc(stage.title)}</b>
+              <span>${stage.correct}/${stage.total} درست</span>
+              <small>${stage.allCorrect ? "پاسخ‌های این بخش درست بود" : "برای مرور دوباره مناسب است"}</small>
+            </article>`).join("")}
+        </div>
+        <h3>ماژول‌هایی برای مرور</h3>
+        ${reviewList}
+        <h3>منابع پیشنهادی برای ادامه</h3>
+        <div class="sace-next-links">${links || "<p>از نقشه راه ماژول‌ها شروع کن.</p>"}</div>
+        <div class="sace-actions"><button type="button" class="sace-btn" id="sace-restart">شروع دوباره</button></div>
+      </div>`;
+
+    root.querySelector("#sace-restart").addEventListener("click", renderIntro);
+  }
+
+  renderIntro();
 })();

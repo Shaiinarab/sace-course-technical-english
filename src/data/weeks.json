@@ -1,10 +1,638 @@
 [
-{"week":1,"title":"پایه‌های انگلیسی مهندسی کامپیوتر","topic":"محیط توسعه، فایل، پوشه و ترمینال","objective":"نام‌گذاری اجزا و فهم دستورهای ساده","vocab":[["file","پرونده"],["folder","پوشه"],["directory","پوشه / مسیر"],["install","نصب کردن"],["run","اجرا کردن"],["open","باز کردن"],["save","ذخیره کردن"],["delete","حذف کردن"],["terminal","پایانه"],["command","دستور"],["path","مسیر"],["version","نسخه"]],"grammar":"الگوی جمله ساده، فعل امری و تلفظ صداهای پایه","listen":"یک ویدیوی مقدماتی درباره terminal را با زیرنویس انگلیسی ببین؛ ۵ دستور را یادداشت کن.","read":"بخش نصب یک ابزار ساده را بخوان و پیش‌نیازها را پیدا کن.","write":"۱۰ دستور ترمینال را با یک جمله انگلیسی ساده و توضیح فارسی ثبت کن.","speak":"محیط توسعه خودت را در ۳۰ ثانیه معرفی کن.","project":"ساخت پوشه یادگیری و نوشتن ۱۰ دستور ترمینال","days":["ساخت واژه‌نامه ۱۲ واژه‌ای","تمرین تلفظ واژه‌ها","خواندن دستور نصب","گوش‌دادن و استخراج ۵ دستور","نوشتن ۱۰ دستور ترمینال","ضبط معرفی محیط توسعه","مرور و خودارزیابی"]},
-{"week":2,"title":"Git، GitHub و دستورالعمل فنی","topic":"مخزن، commit و همکاری","objective":"دنبال‌کردن دستورالعمل و توصیف تغییرات","vocab":[["repository","مخزن"],["clone","دریافت یک کپی از مخزن"],["commit","ثبت تغییر"],["push","ارسال تغییر"],["pull","دریافت تغییر"],["branch","شاخه"],["merge","ادغام"],["conflict","تعارض"],["stage","آماده‌سازی"],["remote","مخزن راه‌دور"],["README","راهنمای پروژه"]],"grammar":"افعال امری، واژه‌های ترتیب‌دهنده و گذشته ساده","listen":"آموزش مقدماتی Git را ببین و مراحل را به ترتیب بنویس.","read":"راهنمای GitHub برای ساخت repository را مرور کن.","write":"یک README کوتاه با هدف، نصب و اجرا بنویس.","speak":"فرایند commit و push را توضیح بده.","project":"ساخت repository و README انگلیسی","days":["یادگیری واژگان Git","خواندن راهنمای GitHub","تمرین clone و status","تمرین add و commit","نوشتن README","ضبط توضیح workflow","مرور و اصلاح مخزن"]},
-{"week":3,"title":"خواندن مستندات و فهم خطاها","topic":"HTML/CSS یا مبانی Python","objective":"پیداکردن اطلاعات کلیدی و تفسیر پیام خطا","vocab":[["syntax","نحو"],["error","خطا"],["warning","هشدار"],["undefined","تعریف‌نشده"],["missing","مفقود"],["invalid","نامعتبر"],["expected","مورد انتظار"],["required","الزامی"],["deprecated","منسوخ"],["dependency","وابستگی"]],"grammar":"Skimming، scanning و عبارت‌های علت و نتیجه","listen":"یک ویدیوی رفع خطا را ببین و علت و راه‌حل را جدا کن.","read":"یک صفحه مستندات را سریع مرور و بخش مثال را دقیق بخوان.","write":"۱۵ خطای رایج و راه‌حلشان را در Error Dictionary ثبت کن.","speak":"یک خطا را با الگوی problem-cause-fix توضیح بده.","project":"ساخت فرهنگ خطا با ۱۵ نمونه","days":["شناخت ساختار مستندات","تمرین skimming","تمرین scanning","واژگان خطاها","ثبت ۵ خطای واقعی","تکمیل ۱۵ خطا","مرور و توضیح شفاهی"]},
-{"week":4,"title":"پرسیدن سوال فنی","topic":"Debugging و انجمن‌های پرسش‌وپاسخ","objective":"شرح مساله، نتیجه مورد انتظار و تلاش‌های انجام‌شده","vocab":[["issue","مساله"],["bug","اشکال"],["expected","مورد انتظار"],["actual","واقعی"],["reproduce","بازآفرینی"],["workaround","راه‌حل موقت"],["solution","راه‌حل"],["attempt","تلاش"],["context","زمینه"]],"grammar":"ساخت سوال، درخواست مودبانه و بازگویی","listen":"یک پاسخ فنی را گوش کن و راه‌حل را خلاصه کن.","read":"یک سوال خوب در Stack Overflow را تحلیل کن.","write":"یک سوال Stack Overflow-style و یک GitHub issue بنویس.","speak":"مساله را بدون خواندن متن در ۶۰ ثانیه شرح بده.","project":"پیش‌نویس سوال فنی و issue","days":["تحلیل سوال خوب","یادگیری question forms","توصیف expected/actual","نوشتن مراحل بازتولید","نوشتن issue","بازبینی همتا","تمرین توضیح شفاهی"]},
-{"week":5,"title":"گوش‌دادن به محتوای فنی","topic":"آموزش مقدماتی برنامه‌نویسی","objective":"یادداشت‌برداری، تشخیص واژه و خلاصه‌سازی","vocab":[["function","تابع"],["variable","متغیر"],["loop","حلقه"],["condition","شرط"],["array","آرایه"],["object","شی"],["parameter","پارامتر"],["return","بازگرداندن"],["debug","اشکال‌زدایی"],["output","خروجی"]],"grammar":"عبارت‌های توضیح فرایند و خلاصه‌سازی","listen":"یک آموزش ۵ تا ۱۰ دقیقه‌ای را دو بار گوش کن؛ بار دوم یادداشت بردار.","read":"مستندات همان مفهوم را بخوان و با ویدیو تطبیق بده.","write":"خلاصه انگلیسی ۸۰ تا ۱۲۰ کلمه‌ای و فهرست واژگان بساز.","speak":"خلاصه ویدیوی آموزشی را بازگو کن.","project":"خلاصه و واژه‌نامه یک آموزش","days":["انتخاب ویدیو","گوش‌دادن بدون توقف","گوش‌دادن با زیرنویس","استخراج واژگان","خواندن مستندات مرتبط","نوشتن خلاصه","ضبط خلاصه صوتی"]},
-{"week":6,"title":"توضیح کد به انگلیسی","topic":"شرح یک برنامه یا کامپوننت کوچک","objective":"شرح کارکرد، ترتیب اجرا و رابطه علت‌ومعلول","vocab":[["define","تعریف کردن"],["declare","اعلان کردن"],["initialize","مقداردهی اولیه"],["call","فراخوانی"],["iterate","پیمایش کردن"],["argument","آرگومان"],["parameter","پارامتر"],["condition","شرط"],["return","بازگرداندن"]],"grammar":"حال ساده، توصیف فنی و sequence words","listen":"توضیح کد یک برنامه‌نویس را گوش کن و ساختار بیان را استخراج کن.","read":"کد کوتاه خودت را خط‌به‌خط مرور کن.","write":"برای ۱۰ خط کد، توضیح یک‌جمله‌ای بنویس.","speak":"توضیح ۱ تا ۲ دقیقه‌ای از یک قطعه کد ضبط کن.","project":"ویدیوی توضیح کد","days":["انتخاب قطعه کد","واژگان و افعال","نوشتن توضیح خطی","تمرین cause/effect","تمرین بلندخوانی","ضبط نسخه اول","بازضبط و ارزیابی"]},
-{"week":7,"title":"همکاری و ارتباط حرفه‌ای","topic":"Code review، issue و pull request","objective":"درخواست، بازخورد و پیشنهاد محترمانه","vocab":[["review","بازبینی"],["approve","تایید کردن"],["request changes","درخواست تغییر"],["assign","واگذار کردن"],["mention","اشاره کردن"],["resolve","برطرف کردن"],["feedback","بازخورد"],["suggestion","پیشنهاد"],["deadline","مهلت"],["collaborate","همکاری کردن"]],"grammar":"درخواست مودبانه، پیشنهاد و بازخورد سازنده","listen":"یک code review را بخوان/بشنو و لحن آن را بررسی کن.","read":"یک pull request واقعی متن‌باز را مرور کن.","write":"کامنت حرفه‌ای، توضیح PR و بازخورد code review بنویس.","speak":"تغییر پیشنهادی خود را با لحن حرفه‌ای توضیح بده.","project":"نمونه PR و code review","days":["واژگان همکاری","تحلیل PR","نوشتن عنوان و توضیح PR","نوشتن پیشنهاد محترمانه","تمرین پاسخ به بازخورد","بازبینی همتا","تکمیل نمونه‌ها"]},
-{"week":8,"title":"پورتفولیو، رزومه و مصاحبه","topic":"ارایه پروژه شخصی","objective":"معرفی خود، شرح دستاورد و پاسخ به سوال مصاحبه","vocab":[["feature","قابلیت"],["implement","پیاده‌سازی کردن"],["design","طراحی کردن"],["develop","توسعه دادن"],["test","آزمودن"],["deploy","استقرار دادن"],["challenge","چالش"],["improve","بهبود دادن"],["achievement","دستاورد"],["collaborate","همکاری کردن"]],"grammar":"معرفی، گذشته ساده برای تجربه و پاسخ ساختاریافته","listen":"یک معرفی پروژه کوتاه را گوش کن و ساختار آن را تقلید کن.","read":"رزومه انگلیسی یک توسعه‌دهنده را از نظر ساختار بررسی کن.","write":"بخش رزومه، headline لینکدین و معرفی پروژه بنویس.","speak":"معرفی ۹۰ ثانیه‌ای پروژه را ضبط کن.","project":"رزومه و معرفی ۹۰ ثانیه‌ای پروژه","days":["انتخاب پروژه","واژگان دستاورد","نوشتن رزومه","نوشتن headline","تمرین پرسش‌های مصاحبه","ضبط معرفی پروژه","بازبینی نهایی و انتشار"]}
+  {
+    "week": 1,
+    "title": "پایه‌های انگلیسی مهندسی کامپیوتر",
+    "topic": "محیط توسعه، فایل، پوشه و ترمینال",
+    "objective": "نام‌گذاری اجزا و فهم دستورهای ساده",
+    "vocab": [
+      [
+        "file",
+        "پرونده"
+      ],
+      [
+        "folder",
+        "پوشه"
+      ],
+      [
+        "directory",
+        "پوشه / مسیر"
+      ],
+      [
+        "install",
+        "نصب کردن"
+      ],
+      [
+        "run",
+        "اجرا کردن"
+      ],
+      [
+        "open",
+        "باز کردن"
+      ],
+      [
+        "save",
+        "ذخیره کردن"
+      ],
+      [
+        "delete",
+        "حذف کردن"
+      ],
+      [
+        "terminal",
+        "پایانه"
+      ],
+      [
+        "command",
+        "دستور"
+      ],
+      [
+        "path",
+        "مسیر"
+      ],
+      [
+        "version",
+        "نسخه"
+      ]
+    ],
+    "grammar": "الگوی جمله ساده، فعل امری و تلفظ صداهای پایه",
+    "listen": "یک ویدیوی مقدماتی درباره terminal را با زیرنویس انگلیسی ببین؛ ۵ دستور را یادداشت کن.",
+    "read": "بخش نصب یک ابزار ساده را بخوان و پیش‌نیازها را پیدا کن.",
+    "write": "۱۰ دستور ترمینال را با یک جمله انگلیسی ساده و توضیح فارسی ثبت کن.",
+    "speak": "محیط توسعه خودت را در ۳۰ ثانیه معرفی کن.",
+    "project": "ساخت پوشه یادگیری و نوشتن ۱۰ دستور ترمینال",
+    "days": [
+      "ساخت واژه‌نامه ۱۲ واژه‌ای",
+      "تمرین تلفظ واژه‌ها",
+      "خواندن دستور نصب",
+      "گوش‌دادن و استخراج ۵ دستور",
+      "نوشتن ۱۰ دستور ترمینال",
+      "ضبط معرفی محیط توسعه",
+      "مرور و خودارزیابی"
+    ],
+    "targetBand": "A1–A2 (پیشنهادی؛ غیررسمی)",
+    "artifact": "یک README کوتاه برای محیط توسعه خودت با ۵ دستور، توضیح کاربرد هرکدام و یک دستور اجرای پروژه.",
+    "aiFreeCheck": "بدون نگاه به یادداشت‌ها، سه دستور ترمینال را با یک جمله انگلیسی توضیح بده و بگو هرکدام چه ورودی یا خروجی‌ای دارد.",
+    "aiPrompt": "Act as a patient English tutor for a beginner computer-engineering student. Ask me to explain five terminal commands in simple English, one at a time. Correct only the most important grammar and word-choice errors. Do not write my README for me.",
+    "resources": [
+      {
+        "title": "MIT — The Missing Semester: Shell Tools",
+        "url": "https://missing.csail.mit.edu/2020/course-shell/",
+        "purpose": "Read command descriptions and summarize what each command does."
+      },
+      {
+        "title": "Linux man-pages project",
+        "url": "https://man7.org/linux/man-pages/",
+        "purpose": "Practice reading the NAME, SYNOPSIS and DESCRIPTION sections of a manual page."
+      }
+    ]
+  },
+  {
+    "week": 2,
+    "title": "Git، GitHub و دستورالعمل فنی",
+    "topic": "مخزن، commit و همکاری",
+    "objective": "دنبال‌کردن دستورالعمل و توصیف تغییرات",
+    "vocab": [
+      [
+        "repository",
+        "مخزن"
+      ],
+      [
+        "clone",
+        "دریافت یک کپی از مخزن"
+      ],
+      [
+        "commit",
+        "ثبت تغییر"
+      ],
+      [
+        "push",
+        "ارسال تغییر"
+      ],
+      [
+        "pull",
+        "دریافت تغییر"
+      ],
+      [
+        "branch",
+        "شاخه"
+      ],
+      [
+        "merge",
+        "ادغام"
+      ],
+      [
+        "conflict",
+        "تعارض"
+      ],
+      [
+        "stage",
+        "آماده‌سازی"
+      ],
+      [
+        "remote",
+        "مخزن راه‌دور"
+      ],
+      [
+        "README",
+        "راهنمای پروژه"
+      ]
+    ],
+    "grammar": "افعال امری، واژه‌های ترتیب‌دهنده و گذشته ساده",
+    "listen": "آموزش مقدماتی Git را ببین و مراحل را به ترتیب بنویس.",
+    "read": "راهنمای GitHub برای ساخت repository را مرور کن.",
+    "write": "یک README کوتاه با هدف، نصب و اجرا بنویس.",
+    "speak": "فرایند commit و push را توضیح بده.",
+    "project": "ساخت repository و README انگلیسی",
+    "days": [
+      "یادگیری واژگان Git",
+      "خواندن راهنمای GitHub",
+      "تمرین clone و status",
+      "تمرین add و commit",
+      "نوشتن README",
+      "ضبط توضیح workflow",
+      "مرور و اصلاح مخزن"
+    ],
+    "targetBand": "A2 (پیشنهادی؛ غیررسمی)",
+    "artifact": "یک گزارش کوتاه از تغییر Git شامل branch، commit و push؛ همراه با لینک یک pull request آزمایشی.",
+    "aiFreeCheck": "تفاوت working tree، staging area و remote را با مثال خودت توضیح بده.",
+    "aiPrompt": "Role-play as a teammate reviewing my Git workflow. Ask me to explain branch, commit, push and pull request in my own words. Give one correction at a time and ask a follow-up question. Do not write the explanation for me.",
+    "resources": [
+      {
+        "title": "GitHub Skills — Introduction to GitHub",
+        "url": "https://github.com/skills/introduction-to-github",
+        "purpose": "Complete the hands-on repository, branch, commit and pull-request exercise."
+      },
+      {
+        "title": "GitHub Docs — About pull requests",
+        "url": "https://docs.github.com/en/pull-requests/get-started/about-pull-requests",
+        "purpose": "Read the lifecycle of a pull request and explain its purpose."
+      }
+    ]
+  },
+  {
+    "week": 3,
+    "title": "خواندن مستندات و فهم خطاها",
+    "topic": "HTML/CSS یا مبانی Python",
+    "objective": "پیداکردن اطلاعات کلیدی و تفسیر پیام خطا",
+    "vocab": [
+      [
+        "syntax",
+        "نحو"
+      ],
+      [
+        "error",
+        "خطا"
+      ],
+      [
+        "warning",
+        "هشدار"
+      ],
+      [
+        "undefined",
+        "تعریف‌نشده"
+      ],
+      [
+        "missing",
+        "مفقود"
+      ],
+      [
+        "invalid",
+        "نامعتبر"
+      ],
+      [
+        "expected",
+        "مورد انتظار"
+      ],
+      [
+        "required",
+        "الزامی"
+      ],
+      [
+        "deprecated",
+        "منسوخ"
+      ],
+      [
+        "dependency",
+        "وابستگی"
+      ]
+    ],
+    "grammar": "Skimming، scanning و عبارت‌های علت و نتیجه",
+    "listen": "یک ویدیوی رفع خطا را ببین و علت و راه‌حل را جدا کن.",
+    "read": "یک صفحه مستندات را سریع مرور و بخش مثال را دقیق بخوان.",
+    "write": "۱۵ خطای رایج و راه‌حلشان را در Error Dictionary ثبت کن.",
+    "speak": "یک خطا را با الگوی problem-cause-fix توضیح بده.",
+    "project": "ساخت فرهنگ خطا با ۱۵ نمونه",
+    "days": [
+      "شناخت ساختار مستندات",
+      "تمرین skimming",
+      "تمرین scanning",
+      "واژگان خطاها",
+      "ثبت ۵ خطای واقعی",
+      "تکمیل ۱۵ خطا",
+      "مرور و توضیح شفاهی"
+    ],
+    "targetBand": "A2–B1 (پیشنهادی؛ غیررسمی)",
+    "artifact": "یک واژه‌نامه ۱۰ اصطلاحی از مستندات واقعی با تعریف انگلیسی ساده، معادل فارسی و جمله نمونه.",
+    "aiFreeCheck": "یک پاراگراف کوتاه از مستندات را بخوان و بدون ترجمه کلمه‌به‌کلمه، هدف آن را در سه جمله توضیح بده.",
+    "aiPrompt": "Act as a documentation-reading coach. Give me a short excerpt from an official JavaScript or Python guide. Ask me to identify the main instruction, unfamiliar terms and one implied prerequisite. Let me explain first; then correct my summary.",
+    "resources": [
+      {
+        "title": "MDN — JavaScript Guide",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+        "purpose": "Read a short section and paraphrase one language feature."
+      },
+      {
+        "title": "Python — The Tutorial",
+        "url": "https://docs.python.org/3/tutorial/",
+        "purpose": "Compare the tutorial's examples with the code you already know."
+      }
+    ]
+  },
+  {
+    "week": 4,
+    "title": "پرسیدن سوال فنی",
+    "topic": "Debugging و انجمن‌های پرسش‌وپاسخ",
+    "objective": "شرح مساله، نتیجه مورد انتظار و تلاش‌های انجام‌شده",
+    "vocab": [
+      [
+        "issue",
+        "مساله"
+      ],
+      [
+        "bug",
+        "اشکال"
+      ],
+      [
+        "expected",
+        "مورد انتظار"
+      ],
+      [
+        "actual",
+        "واقعی"
+      ],
+      [
+        "reproduce",
+        "بازآفرینی"
+      ],
+      [
+        "workaround",
+        "راه‌حل موقت"
+      ],
+      [
+        "solution",
+        "راه‌حل"
+      ],
+      [
+        "attempt",
+        "تلاش"
+      ],
+      [
+        "context",
+        "زمینه"
+      ]
+    ],
+    "grammar": "ساخت سوال، درخواست مودبانه و بازگویی",
+    "listen": "یک پاسخ فنی را گوش کن و راه‌حل را خلاصه کن.",
+    "read": "یک سوال خوب در Stack Overflow را تحلیل کن.",
+    "write": "یک سوال Stack Overflow-style و یک GitHub issue بنویس.",
+    "speak": "مساله را بدون خواندن متن در ۶۰ ثانیه شرح بده.",
+    "project": "پیش‌نویس سوال فنی و issue",
+    "days": [
+      "تحلیل سوال خوب",
+      "یادگیری question forms",
+      "توصیف expected/actual",
+      "نوشتن مراحل بازتولید",
+      "نوشتن issue",
+      "بازبینی همتا",
+      "تمرین توضیح شفاهی"
+    ],
+    "targetBand": "A2–B1 (پیشنهادی؛ غیررسمی)",
+    "artifact": "یک issue انگلیسی شامل عنوان دقیق، محیط اجرا، مراحل بازتولید، رفتار مورد انتظار، رفتار واقعی و یک نمونه حداقلی.",
+    "aiFreeCheck": "در ۶۰ ثانیه، مسئله را طوری توضیح بده که هم‌تیمی بتواند آن را بازتولید کند؛ سپس یک سؤال روشن‌کننده از او بپرس.",
+    "aiPrompt": "Act as a maintainer receiving my bug report. Do not rewrite it immediately. Check whether the title, environment, reproduction steps, expected behavior, actual behavior and minimal example are present. Ask for missing information, then give concise language feedback.",
+    "resources": [
+      {
+        "title": "Stack Overflow — How do I ask a good question?",
+        "url": "https://stackoverflow.com/help/how-to-ask",
+        "purpose": "Use its guidance to improve the title, context and reproducibility of your question."
+      },
+      {
+        "title": "GitHub Docs — Creating an issue",
+        "url": "https://docs.github.com/en/issues/tracking-your-work-with-issues/creating-an-issue",
+        "purpose": "Turn the bug report into a clear, actionable issue."
+      }
+    ]
+  },
+  {
+    "week": 5,
+    "title": "گوش‌دادن به محتوای فنی",
+    "topic": "آموزش مقدماتی برنامه‌نویسی",
+    "objective": "یادداشت‌برداری، تشخیص واژه و خلاصه‌سازی",
+    "vocab": [
+      [
+        "function",
+        "تابع"
+      ],
+      [
+        "variable",
+        "متغیر"
+      ],
+      [
+        "loop",
+        "حلقه"
+      ],
+      [
+        "condition",
+        "شرط"
+      ],
+      [
+        "array",
+        "آرایه"
+      ],
+      [
+        "object",
+        "شی"
+      ],
+      [
+        "parameter",
+        "پارامتر"
+      ],
+      [
+        "return",
+        "بازگرداندن"
+      ],
+      [
+        "debug",
+        "اشکال‌زدایی"
+      ],
+      [
+        "output",
+        "خروجی"
+      ]
+    ],
+    "grammar": "عبارت‌های توضیح فرایند و خلاصه‌سازی",
+    "listen": "یک آموزش ۵ تا ۱۰ دقیقه‌ای را دو بار گوش کن؛ بار دوم یادداشت بردار.",
+    "read": "مستندات همان مفهوم را بخوان و با ویدیو تطبیق بده.",
+    "write": "خلاصه انگلیسی ۸۰ تا ۱۲۰ کلمه‌ای و فهرست واژگان بساز.",
+    "speak": "خلاصه ویدیوی آموزشی را بازگو کن.",
+    "project": "خلاصه و واژه‌نامه یک آموزش",
+    "days": [
+      "انتخاب ویدیو",
+      "گوش‌دادن بدون توقف",
+      "گوش‌دادن با زیرنویس",
+      "استخراج واژگان",
+      "خواندن مستندات مرتبط",
+      "نوشتن خلاصه",
+      "ضبط خلاصه صوتی"
+    ],
+    "targetBand": "A2–B1 (پیشنهادی؛ غیررسمی)",
+    "artifact": "یادداشت شنیداری با ۵ واژه کلیدی، ۳ نکته اصلی و یک خلاصه ۸۰ تا ۱۲۰ کلمه‌ای.",
+    "aiFreeCheck": "بدون متن یا زیرنویس، ایده اصلی یک توضیح فنی کوتاه را در ۶۰ تا ۹۰ ثانیه بازگو کن.",
+    "aiPrompt": "Be my listening and speaking examiner. Ask me to summarize a short technical explanation in English. First assess whether I captured the main idea and sequence; then ask two follow-up questions. Correct only errors that block meaning or make the explanation unclear.",
+    "resources": [
+      {
+        "title": "MIT OpenCourseWare — Introduction to Algorithms lecture videos",
+        "url": "https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-videos/",
+        "purpose": "Listen to a short lecture segment and extract the claim, example and conclusion."
+      },
+      {
+        "title": "Computerphile",
+        "url": "https://www.youtube.com/@Computerphile",
+        "purpose": "Choose one short computer-science explanation and retell its central idea. Regional video access is unverified."
+      }
+    ]
+  },
+  {
+    "week": 6,
+    "title": "توضیح کد به انگلیسی",
+    "topic": "شرح یک برنامه یا کامپوننت کوچک",
+    "objective": "شرح کارکرد، ترتیب اجرا و رابطه علت‌ومعلول",
+    "vocab": [
+      [
+        "define",
+        "تعریف کردن"
+      ],
+      [
+        "declare",
+        "اعلان کردن"
+      ],
+      [
+        "initialize",
+        "مقداردهی اولیه"
+      ],
+      [
+        "call",
+        "فراخوانی"
+      ],
+      [
+        "iterate",
+        "پیمایش کردن"
+      ],
+      [
+        "argument",
+        "آرگومان"
+      ],
+      [
+        "parameter",
+        "پارامتر"
+      ],
+      [
+        "condition",
+        "شرط"
+      ],
+      [
+        "return",
+        "بازگرداندن"
+      ]
+    ],
+    "grammar": "حال ساده، توصیف فنی و sequence words",
+    "listen": "توضیح کد یک برنامه‌نویس را گوش کن و ساختار بیان را استخراج کن.",
+    "read": "کد کوتاه خودت را خط‌به‌خط مرور کن.",
+    "write": "برای ۱۰ خط کد، توضیح یک‌جمله‌ای بنویس.",
+    "speak": "توضیح ۱ تا ۲ دقیقه‌ای از یک قطعه کد ضبط کن.",
+    "project": "ویدیوی توضیح کد",
+    "days": [
+      "انتخاب قطعه کد",
+      "واژگان و افعال",
+      "نوشتن توضیح خطی",
+      "تمرین cause/effect",
+      "تمرین بلندخوانی",
+      "ضبط نسخه اول",
+      "بازضبط و ارزیابی"
+    ],
+    "targetBand": "B1 (پیشنهادی؛ غیررسمی)",
+    "artifact": "یک walkthrough انگلیسی ۶۰ تا ۹۰ ثانیه‌ای از یک تابع: ورودی، خروجی، مراحل، edge case و یک تست.",
+    "aiFreeCheck": "کد خودت را ببند و منطق یک تابع را توضیح بده؛ سپس یک edge case را پیش‌بینی کن.",
+    "aiPrompt": "Act as a code-explanation interviewer. Ask me to explain one function's inputs, outputs, control flow and edge cases. Do not explain the code for me. Ask follow-up questions when my wording is vague, then give feedback on clarity and technical vocabulary.",
+    "resources": [
+      {
+        "title": "Google — Technical Writing One",
+        "url": "https://developers.google.com/tech-writing/one",
+        "purpose": "Apply terminology consistency, active voice and clear paragraph structure to a code explanation."
+      },
+      {
+        "title": "Python — The Tutorial",
+        "url": "https://docs.python.org/3/tutorial/",
+        "purpose": "Use an official example as the basis for a short spoken explanation."
+      }
+    ]
+  },
+  {
+    "week": 7,
+    "title": "همکاری و ارتباط حرفه‌ای",
+    "topic": "Code review، issue و pull request",
+    "objective": "درخواست، بازخورد و پیشنهاد محترمانه",
+    "vocab": [
+      [
+        "review",
+        "بازبینی"
+      ],
+      [
+        "approve",
+        "تایید کردن"
+      ],
+      [
+        "request changes",
+        "درخواست تغییر"
+      ],
+      [
+        "assign",
+        "واگذار کردن"
+      ],
+      [
+        "mention",
+        "اشاره کردن"
+      ],
+      [
+        "resolve",
+        "برطرف کردن"
+      ],
+      [
+        "feedback",
+        "بازخورد"
+      ],
+      [
+        "suggestion",
+        "پیشنهاد"
+      ],
+      [
+        "deadline",
+        "مهلت"
+      ],
+      [
+        "collaborate",
+        "همکاری کردن"
+      ]
+    ],
+    "grammar": "درخواست مودبانه، پیشنهاد و بازخورد سازنده",
+    "listen": "یک code review را بخوان/بشنو و لحن آن را بررسی کن.",
+    "read": "یک pull request واقعی متن‌باز را مرور کن.",
+    "write": "کامنت حرفه‌ای، توضیح PR و بازخورد code review بنویس.",
+    "speak": "تغییر پیشنهادی خود را با لحن حرفه‌ای توضیح بده.",
+    "project": "نمونه PR و code review",
+    "days": [
+      "واژگان همکاری",
+      "تحلیل PR",
+      "نوشتن عنوان و توضیح PR",
+      "نوشتن پیشنهاد محترمانه",
+      "تمرین پاسخ به بازخورد",
+      "بازبینی همتا",
+      "تکمیل نمونه‌ها"
+    ],
+    "targetBand": "B1–B2 (پیشنهادی؛ غیررسمی)",
+    "artifact": "یک review comment سازنده و یک توضیح کوتاه برای pull request، با اشاره به فایل و رفتار موردنظر.",
+    "aiFreeCheck": "یک diff کوچک را بخوان و یک پیشنهاد اصلاحی مؤدبانه همراه با دلیل فنی بیان کن.",
+    "aiPrompt": "Role-play as a teammate in a code review. Show me a small change description and ask me to write one respectful, specific review comment. Require evidence from the diff and a suggested next step. Do not generate the review comment for me.",
+    "resources": [
+      {
+        "title": "GitHub Docs — Reviewing proposed changes",
+        "url": "https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request",
+        "purpose": "Practice describing a review decision and writing a focused comment."
+      },
+      {
+        "title": "GitHub Docs — About pull requests",
+        "url": "https://docs.github.com/en/pull-requests/get-started/about-pull-requests",
+        "purpose": "Explain the purpose and stages of collaborative review."
+      }
+    ]
+  },
+  {
+    "week": 8,
+    "title": "پورتفولیو، رزومه و مصاحبه",
+    "topic": "ارایه پروژه شخصی",
+    "objective": "معرفی خود، شرح دستاورد و پاسخ به سوال مصاحبه",
+    "vocab": [
+      [
+        "feature",
+        "قابلیت"
+      ],
+      [
+        "implement",
+        "پیاده‌سازی کردن"
+      ],
+      [
+        "design",
+        "طراحی کردن"
+      ],
+      [
+        "develop",
+        "توسعه دادن"
+      ],
+      [
+        "test",
+        "آزمودن"
+      ],
+      [
+        "deploy",
+        "استقرار دادن"
+      ],
+      [
+        "challenge",
+        "چالش"
+      ],
+      [
+        "improve",
+        "بهبود دادن"
+      ],
+      [
+        "achievement",
+        "دستاورد"
+      ],
+      [
+        "collaborate",
+        "همکاری کردن"
+      ]
+    ],
+    "grammar": "معرفی، گذشته ساده برای تجربه و پاسخ ساختاریافته",
+    "listen": "یک معرفی پروژه کوتاه را گوش کن و ساختار آن را تقلید کن.",
+    "read": "رزومه انگلیسی یک توسعه‌دهنده را از نظر ساختار بررسی کن.",
+    "write": "بخش رزومه، headline لینکدین و معرفی پروژه بنویس.",
+    "speak": "معرفی ۹۰ ثانیه‌ای پروژه را ضبط کن.",
+    "project": "رزومه و معرفی ۹۰ ثانیه‌ای پروژه",
+    "days": [
+      "انتخاب پروژه",
+      "واژگان دستاورد",
+      "نوشتن رزومه",
+      "نوشتن headline",
+      "تمرین پرسش‌های مصاحبه",
+      "ضبط معرفی پروژه",
+      "بازبینی نهایی و انتشار"
+    ],
+    "targetBand": "B1–B2 (پیشنهادی؛ غیررسمی)",
+    "artifact": "یک README پورتفولیو، دو bullet رزومه مبتنی بر شواهد و یک pitch صوتی ۹۰ ثانیه‌ای.",
+    "aiFreeCheck": "بدون متن آماده، پروژه را در ۹۰ ثانیه معرفی کن و به سه پرسش پیگیری درباره مسئله، تصمیم فنی و نتیجه پاسخ بده.",
+    "aiPrompt": "Act as a technical interviewer. Ask me for a 90-second project pitch, then ask three follow-up questions about the problem, my contribution, technical decisions and evidence of the result. Evaluate clarity and organization using task-specific CEFR-style descriptors. Do not write my pitch.",
+    "resources": [
+      {
+        "title": "GitHub Docs — Managing your profile README",
+        "url": "https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme",
+        "purpose": "Build a concise portfolio README with evidence-backed project descriptions."
+      },
+      {
+        "title": "Council of Europe — CEFR Companion Volume",
+        "url": "https://www.coe.int/en/web/education/newsroom/-/asset_publisher/fkf5o6A9gZZK/content/id/63912058",
+        "purpose": "Use the speaking, writing and mediation descriptors as a reference—not as a certification."
+      }
+    ]
+  }
 ]

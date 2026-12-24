@@ -18,8 +18,13 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
-      - run: npm install
-      - run: npm run build
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Validate curriculum
+        run: npm run check
+      - name: Build site
+        run: npm run build
       - run: cp llms.txt ./dist/llms.txt
       - uses: actions/upload-pages-artifact@v4
         with:
