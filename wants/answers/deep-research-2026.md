@@ -138,3 +138,14 @@ Do not upload passwords, API keys, private source code, student records or confi
 - GitHub Actions — https://github.com/Shaiinarab/sace-course-technical-english/actions
 
 **Status:** Research report complete. The live link audit, identity fixes and module-5 offline fallback remain separate implementation tasks.
+
+
+## Implementation follow-up (2026-12-25)
+
+The following documentation/identity fixes were applied on this branch and are pending PR review/merge:
+
+- SIDEWAYS.md now links to canonical SACE Hub and SACE Research repositories instead of workspace-relative paths.
+- llms.txt now describes SACE as an independent student-learning initiative, not an official representative of Zand Institute.
+- index.html meta description no longer implies institutional ownership or endorsement.
+
+The live Pages HTTP check, Iran-region access, module-5 offline listening fallback and complete outbound-link audit remain OPEN.
