@@ -113,9 +113,9 @@ Do not upload passwords, API keys, private source code, student records or confi
 
 ## What to change in this repository
 
-1. **SIDEWAYS.md:** replace workspace-relative links with canonical GitHub URLs to SACE Hub and SACE Research.
-2. **llms.txt:** correct the project identity; remove “Zand CE association” and any claim of official institutional ownership.
-3. **index.html:** correct the meta description so it does not imply the institute owns or officially endorses the project.
+1. **SIDEWAYS.md:** [implemented on this branch] replace workspace-relative links with canonical GitHub URLs to SACE Hub and SACE Research.
+2. **llms.txt:** [implemented on this branch] correct the project identity; remove “Zand CE association” and any claim of official institutional ownership.
+3. **index.html:** [implemented on this branch] correct the meta description so it does not imply the institute owns or officially endorses the project.
 4. **src/data/weeks.json:** add a non-video fallback to module 5 and attach purpose/context to each resource; keep the two-resource-per-module invariant.
 5. **src/main.ts:** keep two questions per module, but describe the result as an orientation suggestion rather than a CEFR level.
 6. **README.md:** explain that the quiz is not a CEFR test and that hosted practice services may be unavailable from Iran; no paid API or account should be a course prerequisite.
